@@ -35,7 +35,7 @@ Records reset when the application exits. Payments are simulated.
 
 Medicine records referenced by consultations cannot be deleted. Prescriptions cannot be changed after an invoice is generated, keeping invoice details consistent.
 
-## Requirements
+## Requirements for Building from Source
 
 - **Windows** with a C++17 compiler, such as MSYS2 UCRT64 `g++`, on PATH.
 - No database, web server, third-party C++ package or API key is required.
@@ -43,7 +43,7 @@ Medicine records referenced by consultations cannot be deleted. Prescriptions ca
 
 The source uses the Windows console API. Linux/macOS builds are not supported by this package.
 
-## Build and run
+## Build and Run from Source on Windows    
 
 Open a terminal in the repository root:
 
