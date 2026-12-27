@@ -4,6 +4,20 @@ A C++17 console application that connects patient registration, appointment sche
 
 This is an academic demonstration using in-memory data and simulated payments. It does not connect to a payment gateway or provide clinical decision support.
 
+## Download and Run on Windows
+
+[Download the latest Windows version](https://github.com/hxlmt/TARUMT-Clinic-Management-System/releases/latest)
+
+1. Under **Assets**, download `Clinic-Windows-x64.zip`.
+2. Extract the entire ZIP.
+3. Double-click `ClinicManagement.exe`.
+
+No compiler installation is required. Keep the included instructions and licenses.
+
+Demo login: `admin / 123456`.
+
+Records reset when the application exits. Payments are simulated.
+
 ## Features
 
 | Module | Available operations |
